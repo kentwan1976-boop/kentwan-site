@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="zh-Hans" data-lang="zh">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>我的免费 AI 短视频工具箱 · Kent Wan</title>
+  <meta name="description" content="用 Concat 剪辑加字幕，用 Gemini 配音，用 OmniVoice 克隆声音，再用 faster-whisper 打轴——全程可以不花钱。">
+  <meta name="description" lang="en" content="Edit and caption in Concat, narrate with Gemini, clone a voice in OmniVoice, and time subtitles with faster-whisper — all at no cost.">
+  <link rel="canonical" href="https://kentwan.ggff.net/blog/wo-de-mian-fei-ai-duan-shi-pin-gong-ju-xiang.html">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../assets/favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="我的免费 AI 短视频工具箱">
+  <meta property="og:description" content="用 Concat 剪辑加字幕，用 Gemini 配音，用 OmniVoice 克隆声音，再用 faster-whisper 打轴——全程可以不花钱。">
+  <meta property="og:url" content="https://kentwan.ggff.net/blog/wo-de-mian-fei-ai-duan-shi-pin-gong-ju-xiang.html">
+  <meta property="og:image" content="https://kentwan.ggff.net/assets/img/og.png">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="我的免费 AI 短视频工具箱">
+  <meta name="twitter:description" content="用 Concat 剪辑加字幕，用 Gemini 配音，用 OmniVoice 克隆声音，再用 faster-whisper 打轴——全程可以不花钱。">
+  <meta name="twitter:image" content="https://kentwan.ggff.net/assets/img/og.png">
+  <meta name="theme-color" content="#8E1537">
+  <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main"><span class="t t-zh">跳到正文</span><span class="t t-en">Skip to content</span></a>
+  <div class="draft-bar"><strong><span class="t t-zh">本地预览稿 · 尚未上线</span><span class="t t-en">Local draft · not published</span></strong>
+    <span> · <span class="t t-zh">等你说「上线」才会挂到域名上</span><span class="t t-en">It will not go on the domain until you say “上线”</span></span>
+  </div>
+  <header class="site-header">
+    <a class="wordmark" href="../index.html">Kent Wan</a>
+    <nav class="nav" aria-label="Primary">
+      <a href="../index.html#intro"><span class="t t-zh">简介</span><span class="t t-en">Intro</span></a>
+      <a href="../index.html#works"><span class="t t-zh">作品</span><span class="t t-en">Work</span></a>
+      <a href="../index.html#social"><span class="t t-zh">关注</span><span class="t t-en">Follow</span></a>
+      <a href="../index.html#tools"><span class="t t-zh">工具</span><span class="t t-en">Tools</span></a>
+      <a href="../index.html#blog"><span class="t t-zh">博客</span><span class="t t-en">Blog</span></a>
+      <div class="lang-toggle" role="group" aria-label="Language">
+        <button type="button" data-lang="zh" aria-pressed="true">中</button>
+        <span class="sep" aria-hidden="true">/</span>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+    </nav>
+  </header>
+  <article class="article" id="main">
+    <a class="article-back" href="../index.html#blog"><span class="t t-zh">← 返回博客</span><span class="t t-en">← Back to the blog</span></a>
+    <h1><span class="t t-zh">我的免费 AI 短视频工具箱</span><span class="t t-en">My free AI short-video toolbox</span></h1>
+    <p class="byline"><span class="badge-draft"><span class="t t-zh">草稿</span><span class="t t-en">Draft</span></span> <time datetime="2026-11-27">2026-11-27</time></p>
+    <div class="article-body">
+<div class="t t-zh">
+<p>这是一篇<strong>草稿</strong>，上线前可以改标题、内容和日期。下面记录的是我现在实际在用的一套免费短视频流程。</p>
+<h2>剪辑和字幕：Concat</h2>
+<p><a href="https://concat.standalones.org/#download">Concat</a> 是免费开源的剪映替代。多轨剪辑、加字幕、抠背景、导出竖屏 1080×1920，都可以在自己电脑上完成，素材不用上传，也不加水印。它的自动语音识字还是更适合在图形界面里用；如果只拿文稿加字幕，用命令行一样能做。</p>
+<h2>配音：Gemini 命令行</h2>
+<p>Google 官方的 <a href="https://github.com/google-gemini/gemini-api-cli">gemini-api-cli</a> 可以在终端里生成中文配音。免费层目前能用文字、文件分析和语音转写；生图和做音乐在免费额度里是 0，要付费才开放。配一段短旁白，通常比本地大模型快很多。</p>
+<h2>声音克隆：OmniVoice</h2>
+<p>想用自己的声音时，我会用开源的 <a href="https://github.com/k2-fsa/OmniVoice">OmniVoice</a>。只需一段 3 到 10 秒口齿清楚的录音，就能让它念新的文稿，也支持指定男女、年龄或语气。没有独立显卡时会比较慢：大约 3 秒的话，可能要等两分钟。适合偶尔做几句克隆配音，不适合一口气出很长的旁白。</p>
+<h2>打轴：faster-whisper</h2>
+<p>需要从成品音轨自动出字幕时，用 <a href="https://github.com/SYSTRAN/faster-whisper">faster-whisper</a> 就能在本地转写并打轴。它和 WhisperX 是同一条技术路线，但更轻，不必上 CUDA 也能跑。</p>
+<h2>我现在的顺序</h2>
+<ol>
+<li>用 Concat 剪画面、对齐节奏、导出竖屏。</li>
+<li>旁白用 Gemini 生成；如果想用自己的声音，再交给 OmniVoice。</li>
+<li>需要自动字幕时，把音轨交给 faster-whisper，再把字幕导回 Concat 微调。</li>
+<li>导出成品。全程不必订阅付费剪辑软件。</li>
+</ol>
+</div>
+<div class="t t-en">
+<p>This post is a <strong>draft</strong>. The title, body, and date can be edited before the site goes live. It describes the free short-video workflow I actually use today.</p>
+<h2>Editing and captions: Concat</h2>
+<p><a href="https://concat.standalones.org/#download">Concat</a> is a free, open-source alternative to CapCut. Multi-track editing, captions, background cut-outs, and vertical 1080×1920 export all run on your own computer. Media stays local, and there is no watermark.</p>
+<h2>Narration: Gemini CLI</h2>
+<p>Google&#x27;s official <a href="https://github.com/google-gemini/gemini-api-cli">gemini-api-cli</a> can generate Mandarin narration from the terminal. The free tier currently covers text, file analysis, and transcription; image and music generation are not included in the free quota.</p>
+<h2>Voice cloning: OmniVoice</h2>
+<p>For a cloned voice I use open-source <a href="https://github.com/k2-fsa/OmniVoice">OmniVoice</a>. A clear 3–10 second reference clip is enough. On a machine without a GPU it is slow — about two minutes for a three-second line — so I only use it for short lines.</p>
+<h2>Timing: faster-whisper</h2>
+<p>When I need captions from a finished soundtrack, <a href="https://github.com/SYSTRAN/faster-whisper">faster-whisper</a> transcribes and timestamps locally. It follows the same path as WhisperX, but is light enough to run without CUDA.</p>
+<h2>The order I use</h2>
+<ol>
+<li>Cut picture and timing in Concat, then export a vertical frame.</li>
+<li>Generate narration with Gemini; switch to OmniVoice only when a cloned voice is needed.</li>
+<li>If captions have to be automatic, run the soundtrack through faster-whisper and nudge the timing back in Concat.</li>
+<li>Export. No paid editing subscription is required.</li>
+</ol>
+</div>
+    </div>
+  </article>
+  <footer class="site-footer">
+    <p>© 2026 Kent Wan</p>
+    <p><a href="../index.html#social"><span class="t t-zh">社交账号</span><span class="t t-en">Social</span></a>
+       · kentwan.ggff.net</p>
+  </footer>
+  <script src="../assets/js/gsap.min.js" defer></script>
+  <script src="../assets/js/main.js" defer></script>
+</body>
+</html>

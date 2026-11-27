@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kentwan.ggff.net/sitemap.xml
