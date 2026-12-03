@@ -119,17 +119,6 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 }
 .skip:focus { transform: none; }
 
-/* Draft ribbon */
-.draft-bar {
-  background: var(--ink);
-  color: var(--paper);
-  font-size: 0.78rem;
-  letter-spacing: 0.02em;
-  padding: 0.45rem var(--pad);
-  text-align: center;
-}
-.draft-bar strong { font-weight: 600; color: #f0d4c4; }
-
 /* Header */
 .site-header {
   display: flex;
