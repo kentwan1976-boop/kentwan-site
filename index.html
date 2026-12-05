@@ -3,24 +3,27 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Kent Wan</title>
+  <title>Kent Wan — 照片、短视频与网站</title>
   <meta name="description" content="Kent Wan 的个人网站：照片与短视频、美甲与时尚摄影，以及在用的免费工具。">
-  <meta name="description" lang="en" content="The personal site of Kent Wan: photos and short videos, nail art and fashion photography, and the free tools I use.">
   <link rel="canonical" href="https://kentwan.ggff.net/">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="assets/favicon.ico" sizes="any">
   <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Kent Wan">
+  <meta property="og:title" content="Kent Wan — 照片、短视频与网站">
   <meta property="og:description" content="Kent Wan 的个人网站：照片与短视频、美甲与时尚摄影，以及在用的免费工具。">
   <meta property="og:url" content="https://kentwan.ggff.net/">
   <meta property="og:image" content="https://kentwan.ggff.net/assets/img/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Kent Wan · 照片与短视频 · 美甲与时尚摄影">
   <meta property="og:locale" content="zh_CN">
   <meta property="og:locale:alternate" content="en_US">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Kent Wan">
+  <meta name="twitter:title" content="Kent Wan — 照片、短视频与网站">
   <meta name="twitter:description" content="Kent Wan 的个人网站：照片与短视频、美甲与时尚摄影，以及在用的免费工具。">
   <meta name="twitter:image" content="https://kentwan.ggff.net/assets/img/og.png">
+  <meta name="twitter:image:alt" content="Kent Wan · 照片与短视频 · 美甲与时尚摄影">
   <meta name="theme-color" content="#8E1537">
   <!-- Google Search Console: paste the HTML-tag verification meta here, for example
        <meta name="google-site-verification" content="TOKEN"> -->
@@ -61,26 +64,27 @@
     ]
   }
   </script>
+  <link rel="preload" href="/assets/fonts/bodoni-moda-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/css/styles.css">
 </head>
 <body>
   <a class="skip" href="#main"><span class="t t-zh">跳到正文</span><span class="t t-en">Skip to content</span></a>
   <header class="site-header">
-    <a class="wordmark" href="index.html">Kent Wan</a>
+    <a class="wordmark" href="/">Kent Wan</a>
     <nav class="nav" aria-label="Primary">
-      <a href="index.html#intro"><span class="t t-zh">简介</span><span class="t t-en">Intro</span></a>
-      <a href="index.html#works"><span class="t t-zh">作品</span><span class="t t-en">Work</span></a>
-      <a href="index.html#social"><span class="t t-zh">关注</span><span class="t t-en">Follow</span></a>
-      <a href="index.html#tools"><span class="t t-zh">工具</span><span class="t t-en">Tools</span></a>
-      <a href="index.html#blog"><span class="t t-zh">博客</span><span class="t t-en">Blog</span></a>
+      <a href="#intro"><span class="t t-zh">简介</span><span class="t t-en">Intro</span></a>
+      <a href="#works"><span class="t t-zh">作品</span><span class="t t-en">Work</span></a>
+      <a href="#social"><span class="t t-zh">关注</span><span class="t t-en">Follow</span></a>
+      <a href="#tools"><span class="t t-zh">工具</span><span class="t t-en">Tools</span></a>
+      <a href="#blog"><span class="t t-zh">博客</span><span class="t t-en">Blog</span></a>
       <div class="lang-toggle" role="group" aria-label="Language">
-        <button type="button" data-lang="zh" aria-pressed="true">中</button>
+        <button type="button" data-lang="zh" lang="zh-Hans" aria-label="中文" aria-pressed="true">中</button>
         <span class="sep" aria-hidden="true">/</span>
-        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+        <button type="button" data-lang="en" lang="en" aria-label="English" aria-pressed="false">EN</button>
       </div>
     </nav>
   </header>
-<main id="main">
+<main id="main" tabindex="-1">
 
   <section class="hero" id="intro">
     <h1 class="hero-name" aria-label="Kent Wan"><span>Kent</span><span>Wan</span></h1>
@@ -102,7 +106,7 @@
     <div class="sheet">
       <article class="cell cell-live">
         <a class="frame" href="https://snackformosa.com/" rel="noopener" target="_blank">
-          <div class="frame-media"><img src="assets/img/snackformosa-home.jpg" alt="SnackFormosa 首页截图：台湾茶网店。页头是店名，中间是山景插画和 “Browse our latest products”，下方是产品区。" width="1440" height="1100" style="--ratio:16/9" loading="lazy" decoding="async"></div>
+          <div class="frame-media"><img src="assets/img/snackformosa-home.jpg" alt="SnackFormosa 首页截图，带有山景插画" data-alt-zh="SnackFormosa 首页截图，带有山景插画" data-alt-en="SnackFormosa homepage screenshot with a mountain illustration" width="1440" height="1100" style="--ratio:16/9" loading="lazy" decoding="async"></div>
           <div class="frame-meta">
             <span class="frame-no">01</span>
             <span><span class="t t-zh">已上线</span><span class="t t-en">Live</span> · snackformosa.com</span>
@@ -115,7 +119,7 @@
           <p class="work-kicker"><span class="t t-zh">制作中</span><span class="t t-en">In progress</span></p>
           <div class="work-card-body">
             <h3 class="work-name">Xing Zhi Fa</h3>
-            <p class="work-name-zh">型之发</p>
+            <p class="work-name-zh" lang="zh-Hans">型之发</p>
             <p class="frame-caption"><span class="t t-zh">发型沙龙的线上预约网站，还没上线。</span><span class="t t-en">An online booking site for the hair salon. Not live yet.</span></p>
           </div>
         </div>
@@ -177,18 +181,9 @@
   </section>
 </main>
 
-  <div class="lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Viewer">
-    <div class="lightbox-inner">
-      <button type="button" class="lightbox-close" aria-label="Close">×</button>
-      <button type="button" class="lightbox-nav lightbox-prev" aria-label="Previous">‹</button>
-      <div class="lightbox-stage"></div>
-      <button type="button" class="lightbox-nav lightbox-next" aria-label="Next">›</button>
-      <p class="lightbox-caption"></p>
-    </div>
-  </div>
   <footer class="site-footer">
     <p>© 2026 Kent Wan</p>
-    <p><a href="index.html#social"><span class="t t-zh">社交账号</span><span class="t t-en">Social</span></a>
+    <p><a href="#social"><span class="t t-zh">社交账号</span><span class="t t-en">Social</span></a>
        · kentwan.ggff.net</p>
   </footer>
   <script src="assets/js/gsap.min.js" defer></script>
