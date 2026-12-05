@@ -304,12 +304,12 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
   max-width: 40rem;
 }
 
-/* Portfolio contact sheet */
+/* Work */
 .sheet {
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 0.7rem;
-  align-items: start;
+  grid-template-columns: 1fr;
+  gap: 0.9rem;
+  align-items: stretch;
 }
 .cell { min-width: 0; }
 
@@ -317,9 +317,10 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
   position: relative;
   display: block;
   background: var(--paper);
-  padding: 0.55rem 0.55rem 1.55rem;
+  padding: 0.55rem 0.55rem 0.95rem;
   text-decoration: none;
   color: inherit;
+  height: 100%;
 }
 .frame:hover .frame-media img,
 .frame:hover .frame-media video,
@@ -339,16 +340,17 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
   object-fit: cover;
   transition: transform 0.6s ease;
 }
-.cell-video .frame-media img,
-.cell-video .frame-media video { aspect-ratio: 9 / 16; }
-.cell-wide .frame-media img { aspect-ratio: 3 / 2; }
+.cell-live .frame-media img {
+  object-position: top center;
+}
 
 .frame-meta {
   display: flex;
   justify-content: space-between;
   align-items: baseline;
-  gap: 0.5rem;
-  margin-top: 0.45rem;
+  gap: 0.75rem;
+  margin-top: 0.55rem;
+  padding: 0 0.15rem;
   font-size: 0.75rem;
   color: var(--ink-soft);
 }
@@ -358,8 +360,52 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
   font-size: 0.85rem;
   color: var(--ink);
   letter-spacing: 0.04em;
+  flex: none;
 }
-.frame-meta span:last-child { white-space: nowrap; }
+.frame-caption {
+  margin: 0.45rem 0.15rem 0.15rem;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: var(--ink);
+}
+
+.work-card {
+  height: 100%;
+  min-height: 14rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1.75rem;
+  background: var(--paper);
+  padding: 1.15rem 1.2rem 1.25rem;
+}
+.work-kicker {
+  align-self: flex-start;
+  margin: 0;
+  padding: 0.12rem 0.45rem;
+  border: 1px solid var(--lacquer);
+  color: var(--lacquer-deep);
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  line-height: 1.5;
+}
+.work-card-body { margin-top: auto; }
+.work-name {
+  font-family: var(--display);
+  font-weight: 600;
+  font-size: clamp(2.2rem, 4vw, 3.15rem);
+  line-height: 0.9;
+  letter-spacing: -0.04em;
+  margin: 0;
+}
+.work-name-zh {
+  margin: 0.55rem 0 0;
+  font-family: var(--serif);
+  font-size: 1.05rem;
+  letter-spacing: 0.18em;
+  color: var(--ink-soft);
+}
+.work-card .frame-caption { margin: 0.9rem 0 0; }
 .play-mark {
   position: absolute;
   right: 1rem;
@@ -374,20 +420,11 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
   font-size: 0.7rem;
 }
 
-@media (min-width: 800px) {
+@media (min-width: 900px) {
   .sheet {
-    grid-template-columns: repeat(12, 1fr);
+    grid-template-columns: minmax(0, 1.55fr) minmax(16.5rem, 0.72fr);
     gap: 0.9rem;
   }
-  .cell-01 { grid-column: 1 / 6; }
-  .cell-02 { grid-column: 6 / 13; }
-  .cell-03 { grid-column: 1 / 5; }
-  .cell-04 { grid-column: 5 / 9; }
-  .cell-05 { grid-column: 1 / 8; }
-  .cell-06 { grid-column: 8 / 13; }
-  .cell-wide { grid-column: auto; }
-  .cell-02 { grid-column: 6 / 13; }
-  .cell-05 { grid-column: 1 / 8; }
 }
 
 /* Social list */
